@@ -161,4 +161,5 @@ I'm always interested in learning, collaborating and building new things.
 
 *© 2027 Hustle With Arun*
 
-</div>
+
+![Hustle With Arun Animated Footer](./footer.gif)
