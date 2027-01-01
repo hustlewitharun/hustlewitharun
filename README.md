@@ -157,9 +157,9 @@ I'm always interested in learning, collaborating and building new things.
 
 <br/><br/>
 
+![Hustle With Arun Animated Footer](./footer.gif)
+
+
 **BUILD. LEARN. EXPERIMENT. GROW.**
 
 *© 2027 Hustle With Arun*
-
-
-![Hustle With Arun Animated Footer](./footer.gif)
