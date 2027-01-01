@@ -1,8 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-  <img src="./dark.svg" alt="Arun, digital marketer, Hustle With Arun">
-</picture>
+<div align="center">
+  <img src="./dark.svg" width="100%" alt="Hustle With Arun"/>
+</div>
 
 Hi, I’m Arun, and I run Hustle With Arun.  
 I am learning digital marketing by building practice projects.  
