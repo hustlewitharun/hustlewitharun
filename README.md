@@ -9,7 +9,8 @@
 
 **Building digital solutions that help businesses grow.**
 
-[Portfolio](https://hustlewitharun.vercel.app/) • [GitHub](https://github.com/hustlewitharun) • [Instagram](https://www.instagram.com/hustlewitharun/)
+[Portfolio](https://vercel.app) • [GitHub](https://github.com) • [Instagram](https://instagram.com)
+
 
 </div>
 
